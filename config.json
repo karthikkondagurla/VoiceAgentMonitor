@@ -1,0 +1,11 @@
+{
+    "keywords": ["permission", "agent needs", "approve"],
+    "offsets": {
+        "approve": {"x": 100, "y": 50},
+        "deny": {"x": 200, "y": 50}
+    },
+    "wake_word": "hey assistant",
+    "monitoring_interval": 2,
+    "confidence_threshold": 60,
+    "motion_threshold": 50000 
+}

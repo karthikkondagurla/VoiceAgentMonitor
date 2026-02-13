@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Distribution / Packaging
+dist/
+build/
+*.spec
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# User specific config (optional, but good practice to ignore if it had secrets. Keeping it for now as it has defaults)
+# config.json

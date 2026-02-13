@@ -1,0 +1,10 @@
+speechrecognition
+pyttsx3
+pyaudio
+opencv-python
+pillow
+numpy
+pytesseract
+pyautogui
+pygetwindow
+keyboard
